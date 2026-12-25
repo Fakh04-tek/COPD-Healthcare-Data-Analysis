@@ -63,6 +63,18 @@ The project was organized using Jira to practice Agile project management, inclu
 - Documentation of analytical findings
 - Sprint progress monitoring
 
+### Project Progress
+
+- Three completed sprints
+- 25 project tasks
+- 24 completed tasks
+- 96% task completion rate
+- Relational database modeling planned for Sprint 4
+
+### Jira Documentation
+
+[View Jira Agile Project Management Portfolio](COPD_Jira_Portfolio.csv)
+
 ## Professional Background
 This project integrates my medical education and clinical knowledge with healthcare data analytics and statistical modeling skills.
 
