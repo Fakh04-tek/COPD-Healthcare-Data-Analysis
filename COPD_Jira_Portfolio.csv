@@ -1,0 +1,26 @@
+Issue Key,Task Summary,Issue Type,Status,Priority,Sprint,Story Points
+COPD-1,Define COPD project requirements,Task,Done,High,COPD Sprint 1,5
+COPD-3,Extract and import COPD dataset,Task,Done,High,COPD Sprint 1,2
+COPD-4,Identify missing values,Task,Done,High,COPD Sprint 1,2
+COPD-5,Check duplicate patient IDs,Task,Done,High,COPD Sprint 1,2
+COPD-6,Validate clinical variables,Task,Done,High,COPD Sprint 1,5
+COPD-7,Clean and transform data,Task,Done,High,COPD Sprint 1,5
+COPD-8,Document data quality findings,Task,Done,Medium,COPD Sprint 1,3
+COPD-9,Export cleaned COPD dataset,Task,Done,Medium,COPD Sprint 1,1
+COPD-10,Perform descriptive statistical analysis,Task,Done,Medium,COPD Sprint 2,2
+COPD-11,Analyze COPD severity distribution,Task,Done,Medium,COPD Sprint 2,3
+COPD-12,Analyze smoking history and COPD severity,Task,Done,Medium,COPD Sprint 2,3
+COPD-13,Analyze pulmonary function and COPD severity,Task,Done,Medium,COPD Sprint 2,3
+COPD-14,Analyze exercise capacity and COPD severity,Task,Done,Medium,COPD Sprint 2,3
+COPD-15,Analyze symptom burden and psychological health,Task,Done,Medium,COPD Sprint 2,3
+COPD-16,Perform correlation analysis of clinical variables,Task,Done,Medium,COPD Sprint 2,3
+COPD-17,Summarize exploratory data analysis findings,Task,Done,Medium,COPD Sprint 2,3
+COPD-18,Perform statistical significance testing of clinical correlations,Task,Done,Medium,COPD Sprint 3,5
+COPD-19,Calculate confidence intervals for key clinical correlations,Task,Done,Medium,COPD Sprint 3,5
+COPD-20,Perform sensitivity analysis of outliers and repeated patient IDs,Task,Done,Medium,COPD Sprint 3,5
+COPD-21,Perform comparative analysis across COPD severity groups,Task,Done,Medium,COPD Sprint 3,5
+COPD-22,Perform multivariable regression analysis of exercise capacity,Task,Done,Medium,COPD Sprint 3,5
+COPD-23,Evaluate regression model robustness and diagnostic performance,Task,Done,Medium,COPD Sprint 3,5
+COPD-24,Summarize and interpret advanced statistical analysis findings,Task,Done,Medium,COPD Sprint 3,5
+COPD-25,Define COPD Project System Requirements and SDLC,Task,Done,Medium,COPD Sprint 3,5
+COPD-26,Design and Implement COPD Relational Data Model,Task,To Do,Medium,Backlog,5
