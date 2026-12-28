@@ -230,3 +230,39 @@ The small sample size of the very severe
 category (8 records) and unresolved repeated
 patient IDs limit the interpretation and
 generalizability of these findings.
+
+---
+
+## 10. Overall Distribution of Smoking History
+
+![Smoking History Distribution](10_smoking_history_distribution.png)
+
+### Key Findings
+
+- Mean smoking exposure was 39.70 pack-years.
+- Median smoking exposure was 36 pack-years.
+- Standard deviation was 24.56 pack-years.
+- Smoking exposure ranged from 1 to 109 pack-years.
+- The middle 50% of records ranged from
+  20 to 54 pack-years.
+- The interquartile range was 34 pack-years.
+- The distribution was positively skewed.
+- Relatively few records exceeded 80 pack-years.
+
+### Clinical Interpretation
+
+The distribution demonstrates substantial
+variability in cumulative smoking exposure.
+Smoking history is an important clinical
+variable when evaluating COPD severity,
+pulmonary function, and exercise capacity.
+
+### Data Quality Considerations
+
+Extreme smoking history values require
+verification against the original dataset
+documentation and should not be automatically
+excluded.
+
+These findings describe record-level smoking
+exposure rather than unique-patient prevalence.
