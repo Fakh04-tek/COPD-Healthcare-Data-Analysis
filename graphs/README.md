@@ -897,3 +897,37 @@ The corrected Spearman correlation analysis demonstrates relationships among pul
 
 Further validation of corrected FEV1PRED and assessment of statistical uncertainty using 95% cluster bootstrap confidence intervals are warranted.
 
+## 31. Cluster Bootstrap Confidence Intervals
+
+![Cluster Bootstrap Confidence Intervals](31_cluster_bootstrap_confidence_intervals.png)
+
+### Key Findings
+
+- All seven selected correlations completed 5,000 valid bootstrap iterations.
+- CAT and SGRQ demonstrated the strongest positive association (ρ = 0.718, 95% CI [0.579, 0.822]).
+- Walking distance and SGRQ demonstrated the strongest negative association (ρ = -0.510, 95% CI [-0.648, -0.344]).
+- Smoking history and walking distance demonstrated the weakest association (ρ = -0.238, 95% CI [-0.423, -0.035]).
+- All seven individual 95% confidence intervals excluded zero.
+- CAT and SGRQ had the narrowest confidence interval, indicating greater precision.
+- Smoking history and walking distance had the widest confidence interval, indicating greater uncertainty.
+
+### Clinical Interpretation
+
+Higher symptom burden and poorer respiratory health-related quality of life were associated with reduced functional exercise capacity.
+
+Cluster bootstrapping was used to account for potential dependence among repeated patient observations.
+
+### Limitations
+
+- Relatively small patient sample.
+- Repeated patient IDs were assumed to represent the same patients.
+- Missing paired observations were excluded.
+- Correlations were selected after exploratory data analysis.
+- Confidence intervals were not adjusted for multiple comparisons.
+- Correlation does not establish causality.
+
+### Conclusion
+
+Cluster bootstrap analysis provided additional statistical support for the selected correlations while quantifying their uncertainty. These exploratory findings require further validation.
+
+
