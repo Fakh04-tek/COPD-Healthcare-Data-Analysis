@@ -266,3 +266,29 @@ excluded.
 
 These findings describe record-level smoking
 exposure rather than unique-patient prevalence.
+
+---
+
+## 11. Relationship Between Smoking History and COPD Severity
+
+![Smoking History by COPD Severity](11_smoking_history_by_severity.png)
+
+### Key Findings
+
+- Severe COPD had the highest mean smoking exposure (44.07 pack-years), followed by moderate COPD (42.24 pack-years).
+- Moderate and severe COPD had identical median smoking exposure of 38 pack-years.
+- Severe COPD demonstrated the greatest variability in smoking history.
+- Very severe COPD had the lowest mean and median smoking exposure.
+- Potential upper outliers were observed in the mild and moderate COPD categories.
+- No consistent increasing trend in cumulative smoking exposure was observed across all severity categories.
+
+### Limitations
+
+- The very severe COPD category contained only eight records.
+- Unresolved repeated patient IDs may affect the independence of observations.
+- Extreme PackHistory values require source verification.
+- These findings represent record-level observations and do not establish causation.
+
+### Conclusion
+
+Cumulative smoking exposure did not demonstrate a consistent increasing pattern across COPD severity categories in this dataset. Further investigation using validated patient-level data and adjustment for potential confounding factors is recommended.
