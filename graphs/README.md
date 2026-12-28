@@ -469,3 +469,81 @@ The red dashed line represents the 70% post-bronchodilator diagnostic threshold 
 
 The analysis demonstrates a descriptive inverse relationship between FEV1/FVC ratio and COPD severity. Further clinical and source validation is recommended before drawing definitive conclusions.
 
+---
+
+## 20. Walking Distance by COPD Severity
+
+![Walking Distance by COPD Severity](20_walking_distance_by_severity.png)
+
+### Key Findings
+
+- A total of 100 records with available walking distance measurements were analyzed.
+- Median walking distance progressively decreased with increasing COPD severity:
+  - Mild: 459 meters
+  - Moderate: 419.5 meters
+  - Severe: 375 meters
+  - Very severe: 289 meters
+- Median walking distance was 170 meters lower in very severe COPD compared with mild COPD.
+- The severe category demonstrated the greatest variability (SD = 118.43 meters).
+- Potential lower outliers were observed in the mild and moderate categories.
+- Potential upper outliers were observed in the severe and very severe categories.
+
+### Clinical Interpretation
+
+Greater COPD severity is associated with reduced functional exercise capacity.
+
+### Data Quality
+
+- One record (0.99%) had a missing MWT1Best measurement.
+- No missing COPD severity values were identified.
+- The analysis included 100 of 101 records (99.01%).
+- The missing record was excluded from this analysis only and retained in the cleaned dataset.
+
+### Limitations
+
+- Unequal group sizes.
+- Small sample size in the very severe category (8 records).
+- Unresolved repeated patient IDs.
+- Potential confounding factors.
+
+### Conclusion
+
+The boxplot demonstrates an inverse descriptive association between COPD severity and walking distance without establishing causality or statistical significance.
+
+---
+
+## 21. Mean Walking Distance by COPD Severity
+
+![Mean Walking Distance by COPD Severity](21_mean_walking_distance_by_severity.png)
+
+### Key Findings
+
+| COPD Severity | Records | Mean Distance (m) | SD (m) |
+|---|---:|---:|---:|
+| Mild | 23 | 458.09 | 74.24 |
+| Moderate | 42 | 407.12 | 98.53 |
+| Severe | 27 | 368.67 | 118.43 |
+| Very Severe | 8 | 290.88 | 75.73 |
+
+- Mean walking distance progressively decreased with increasing COPD severity.
+- Mean walking distance was 167.21 meters lower in very severe COPD compared with mild COPD, representing a 36.5% reduction.
+- The severe category demonstrated the greatest variability.
+- Error bars represent mean plus or minus one standard deviation.
+
+### Clinical Interpretation
+
+The findings suggest an inverse association between COPD severity and functional exercise capacity.
+
+### Limitations
+
+- Unequal group sizes and small sample sizes.
+- One missing walking distance measurement.
+- Unresolved repeated patient IDs.
+- Potential confounding factors.
+- Error bars represent variability rather than confidence intervals or statistical significance.
+
+### Conclusion
+
+The bar chart complements the boxplot by demonstrating progressively lower mean walking distances across increasing COPD severity categories. Further statistical analysis is required to establish statistical significance.
+
+
