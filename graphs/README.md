@@ -691,3 +691,34 @@ Advanced COPD severity was generally associated with greater symptom burden, inc
 
 Mean CAT, HAD, and SGRQ scores suggest an association between advanced COPD severity and poorer patient-reported health outcomes. Further statistical analysis is required to establish the significance of these differences.
 
+## 26. Symptom Score Boxplots by COPD Severity
+
+![Symptom Score Boxplots by COPD Severity](26_symptom_score_boxplots_by_severity.png)
+
+### Key Findings
+
+- CAT median scores were higher in severe and very severe COPD groups.
+- HAD median scores increased progressively across all four severity categories.
+- Several upper outliers were observed in HAD scores.
+- SGRQ median scores were highest in the severe COPD group.
+- Score distributions overlapped across severity categories, indicating individual variability in symptom burden.
+- The boxplots demonstrate differences in median scores, interquartile ranges, and score variability.
+
+### Clinical Interpretation
+
+Advanced COPD severity was generally associated with greater symptom burden, psychological distress, and poorer respiratory health-related quality of life.
+
+### Limitations
+
+- Unequal group sizes.
+- Small sample size in the very severe group (n = 8).
+- Unavailable CAT and HAD measurements.
+- Unresolved repeated patient IDs.
+- Potential confounding factors.
+- Potential outliers.
+- Observed differences are descriptive and do not establish statistical significance.
+
+### Conclusion
+
+The boxplots complement the mean score analysis by demonstrating differences in central tendency, variability, and distribution across COPD severity categories. Further statistical testing is required to establish the significance of these differences.
+
