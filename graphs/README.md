@@ -653,3 +653,41 @@ The distributions demonstrate variability in COPD symptom burden, psychological 
 
 CAT, HAD, and SGRQ scores demonstrate heterogeneous health outcomes across COPD records. Further analysis is required to evaluate their relationships with disease severity and functional exercise capacity.
 
+## 25. Mean Symptom Scores by COPD Severity
+
+![Mean Symptom Scores by COPD Severity](25_mean_symptom_scores_by_severity.png)
+
+### Key Findings
+
+| COPD Severity | Mean CAT | Mean HAD | Mean SGRQ |
+|---|---:|---:|---:|
+| Mild | 15.68 | 8.27 | 32.51 |
+| Moderate | 15.21 | 10.12 | 37.48 |
+| Severe | 21.44 | 12.15 | 48.85 |
+| Very Severe | 23.38 | 16.00 | 47.58 |
+
+- CAT scores were higher in severe and very severe COPD, reaching the highest mean of 23.38.
+- HAD scores increased progressively from 8.27 in mild COPD to 16.00 in very severe COPD.
+- SGRQ scores generally increased with COPD severity, reaching the highest mean of 48.85 in the severe group.
+- CAT and SGRQ scores did not increase uniformly across all severity categories.
+- The very severe group demonstrated the highest mean CAT and HAD scores.
+
+### Clinical Interpretation
+
+Advanced COPD severity was generally associated with greater symptom burden, increased psychological distress, and poorer respiratory health-related quality of life.
+
+### Limitations
+
+- Unequal group sizes.
+- Small sample size in the very severe group (n = 8).
+- One unavailable CAT measurement.
+- One unavailable HAD measurement.
+- Unresolved repeated patient IDs.
+- Potential confounding factors.
+- Mean scores do not capture within-group variability.
+- Statistical significance has not been established.
+
+### Conclusion
+
+Mean CAT, HAD, and SGRQ scores suggest an association between advanced COPD severity and poorer patient-reported health outcomes. Further statistical analysis is required to establish the significance of these differences.
+
