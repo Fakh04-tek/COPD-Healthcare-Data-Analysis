@@ -722,3 +722,41 @@ Advanced COPD severity was generally associated with greater symptom burden, psy
 
 The boxplots complement the mean score analysis by demonstrating differences in central tendency, variability, and distribution across COPD severity categories. Further statistical testing is required to establish the significance of these differences.
 
+## 27. Spearman Correlation Between Symptom Scores, Lung Function, and Walking Distance
+
+![Spearman Correlation Heatmap](27_symptom_score_correlation_heatmap.png)
+
+### Key Findings
+
+| Symptom Score | FEV1 | FEV1PRED | FVC | MWT1Best |
+|---|---:|---:|---:|---:|
+| CAT | -0.300 | -0.330 | -0.245 | -0.441 |
+| HAD | -0.225 | -0.251 | -0.133 | -0.336 |
+| SGRQ | -0.318 | -0.371 | -0.219 | -0.510 |
+
+- All 12 Spearman correlation coefficients were negative.
+- SGRQ demonstrated the strongest observed negative correlation with walking distance (ρ = -0.510).
+- CAT demonstrated a moderate negative correlation with walking distance (ρ = -0.441).
+- HAD demonstrated a negative correlation with walking distance (ρ = -0.336).
+- FEV1PRED demonstrated stronger negative correlations with all three symptom scores than FEV1 or FVC.
+- FVC demonstrated the weakest correlations with symptom scores.
+
+### Clinical Interpretation
+
+Higher COPD symptom burden, psychological distress, and poorer respiratory health-related quality of life were associated with reduced lung function and functional exercise capacity.
+
+Walking distance demonstrated stronger correlations with symptom scores than the pulmonary function measurements examined.
+
+### Limitations
+
+- Missing measurements.
+- Unresolved repeated patient IDs.
+- Potential measurement inconsistencies.
+- Potential confounding factors.
+- Statistical significance cannot be established from correlation coefficients alone.
+- Correlation does not establish causality.
+
+### Conclusion
+
+Functional exercise capacity demonstrated the strongest negative correlations with all three symptom scores among the clinical measurements examined. SGRQ showed the strongest observed relationship with walking distance. Further statistical analysis is required to evaluate independent associations and statistical significance.
+
