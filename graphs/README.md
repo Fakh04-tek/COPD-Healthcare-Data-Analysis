@@ -930,4 +930,34 @@ Cluster bootstrapping was used to account for potential dependence among repeate
 
 Cluster bootstrap analysis provided additional statistical support for the selected correlations while quantifying their uncertainty. These exploratory findings require further validation.
 
+## 32. Sensitivity Analysis Comparison
+
+![Sensitivity Analysis Comparison](32_sensitivity_analysis_comparison.png)
+
+### Key Findings
+
+- All seven selected Spearman correlations retained their original positive or negative direction across the three analytical scenarios.
+- CAT and SGRQ consistently demonstrated the strongest positive association.
+- Walking distance and SGRQ consistently demonstrated the strongest negative association.
+- Smoking history and walking distance demonstrated the weakest association.
+- Outlier exclusion generally reduced correlation magnitudes slightly.
+- Patient-level aggregation resulted in minimal changes compared with baseline correlations.
+- Similar bar lengths across the three scenarios support the relative robustness of the selected correlations.
+
+### Clinical Interpretation
+
+The observed relationships among symptom burden, pulmonary function, respiratory health-related quality of life, and functional exercise capacity remained relatively consistent across the analytical scenarios.
+
+### Limitations
+
+- Relatively small patient sample.
+- Unresolved repeated patient IDs.
+- Missing measurements.
+- Potential confounding factors.
+- Results may depend on the outlier exclusion criteria and patient-level aggregation method.
+- Sensitivity analysis does not establish causality or statistical significance.
+
+### Conclusion
+
+Neither outlier exclusion nor patient-level aggregation substantially altered the observed correlation patterns. These findings support the relative robustness of the selected clinical associations under the sensitivity analyses performed. Further validation is recommended.
 
