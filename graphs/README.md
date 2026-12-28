@@ -84,3 +84,25 @@ Pulmonary function demonstrates substantial variability across the COPD study po
 ### Data Quality Considerations
 
 Two values were provisionally corrected. These corrections still require verification against the original source records.
+
+## 5. Comorbidity Distribution in COPD Records
+
+![Comorbidity Distribution](05_comorbidity_distribution.png)
+
+### Key Findings
+
+- Diabetes was the most frequently recorded comorbidity (20.79%).
+- Atrial fibrillation was recorded in 19.80% of records.
+- Muscular conditions were recorded in 18.81% of records.
+- Hypertension was recorded in 11.88% of records.
+- Ischemic heart disease was the least frequently recorded of the five comorbidities (8.91%).
+
+### Clinical Interpretation
+
+The distribution highlights the presence of metabolic, cardiovascular, and muscular comorbidities in the COPD study population. These conditions may contribute to disease burden and functional limitations.
+
+### Data Quality Considerations
+
+- Multiple comorbidities may coexist within the same record.
+- These findings represent record-level frequencies rather than unique-patient prevalence.
+- Interpretation assumes that 1 indicates the presence of a comorbidity, pending confirmation from the dataset documentation.
