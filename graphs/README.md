@@ -546,4 +546,41 @@ The findings suggest an inverse association between COPD severity and functional
 
 The bar chart complements the boxplot by demonstrating progressively lower mean walking distances across increasing COPD severity categories. Further statistical analysis is required to establish statistical significance.
 
+---
 
+## 22. Relationship Between Lung Function and Walking Distance
+
+![Lung Function vs. Walking Distance](22_lung_function_vs_walking_distance.png)
+
+### Key Findings
+
+| Statistical Measure | Result |
+|---|---:|
+| Sample size | 100 |
+| Pearson correlation (r) | 0.423 |
+| P-value | 0.000012 |
+| R-squared | 0.179 |
+| Explained variability | 17.9% |
+| Unexplained variability | 82.1% |
+
+- A moderate positive linear association was observed between FEV1 percent predicted and walking distance.
+- The association was statistically significant under standard Pearson test assumptions.
+- Higher FEV1 percent predicted values were generally associated with greater walking distances.
+- Considerable dispersion around the regression line suggests that lung function alone does not fully explain exercise capacity.
+- A potential outlier was observed at approximately 45% FEV1 predicted and 699 meters of walking distance.
+
+### Clinical Interpretation
+
+Better pulmonary function is associated with greater functional exercise capacity. Other clinical and physiological factors may also influence walking performance.
+
+### Limitations
+
+- One missing walking distance measurement.
+- Unresolved repeated patient IDs.
+- Provisionally corrected FEV1PRED values.
+- Potential outliers and unmeasured confounding factors.
+- Repeated patient IDs may violate the independence assumption and affect the validity of the p-value.
+
+### Conclusion
+
+FEV1 percent predicted demonstrates a moderate positive association with walking distance, accounting for approximately 17.9% of its observed variability. The association does not establish causality.
