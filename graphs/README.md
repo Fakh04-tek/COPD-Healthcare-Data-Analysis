@@ -1205,4 +1205,41 @@ AGE, PackHistory, and FEV1 demonstrated consistent statistically significant ass
 
 SGRQ was statistically significant in the original model but demonstrated reduced robustness in the sensitivity analysis.
 
+## 42. Training vs. Testing R² Across Five Folds
+
+![Cross-Validation Performance](42_cross_validation_r2.png)
+
+### Key Findings
+
+- Training R² remained relatively consistent across the five folds, ranging from 0.483 to 0.572.
+- Testing R² demonstrated greater variability, ranging from 0.206 to 0.536.
+- Folds 2 and 5 demonstrated the largest differences between training and testing performance.
+- Fold 3 demonstrated the highest testing R².
+- Fold 4 demonstrated nearly identical training and testing R² values.
+- All five folds demonstrated positive testing R² values.
+
+### Statistical Interpretation
+
+R² measures the proportion of variability in the outcome explained by the regression model relative to a mean-based baseline.
+
+Differences between training and testing R² suggest potential overfitting or variability in patient characteristics across folds.
+
+### Clinical Interpretation
+
+The model demonstrated predictive ability for exercise capacity in COPD patients, although performance varied across validation folds.
+
+### Limitations
+
+- The relatively small dataset may contribute to variability across folds.
+- Internal cross-validation does not establish external generalizability.
+- Differences between training and testing performance do not definitively establish overfitting.
+- R² alone does not establish clinical predictive utility.
+
+### Conclusion
+
+The regression model demonstrated positive predictive performance across all five validation folds, although variability in testing performance suggests limitations in generalizability.
+
+Further validation using a larger, independent COPD dataset is recommended before clinical predictive application.
+
+
 
