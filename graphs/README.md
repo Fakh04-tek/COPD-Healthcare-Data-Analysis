@@ -432,3 +432,40 @@ The majority of records demonstrated reduced FEV1/FVC ratios, consistent with an
 ### Conclusion
 
 The distribution demonstrates a high prevalence of reduced FEV1/FVC ratios within the dataset. Further clinical and source validation is recommended before drawing definitive diagnostic conclusions.
+
+---
+
+## 19. FEV1/FVC Ratio by COPD Severity
+
+![FEV1/FVC Ratio by COPD Severity](19_fev1_fvc_ratio_by_severity.png)
+
+### Key Findings
+
+- FEV1/FVC ratios progressively decreased with increasing COPD severity.
+- Mean FEV1/FVC ratios by severity:
+  - Mild: 64.19%
+  - Moderate: 56.83%
+  - Severe: 45.72%
+  - Very severe: 35.81%
+- Ten records (9.90%) had ratios at or above the 70% diagnostic threshold, including five mild and five moderate COPD records.
+- All severe and very severe COPD records had ratios below 70%.
+- Potential lower outliers were observed in the mild and moderate categories.
+
+### Clinical Interpretation
+
+The decreasing FEV1/FVC ratios across COPD severity categories are consistent with increasing airflow obstruction.
+
+The red dashed line represents the 70% post-bronchodilator diagnostic threshold for COPD.
+
+### Limitations
+
+- Bronchodilator measurement status is unknown.
+- Previously identified pulmonary function inconsistencies require further verification.
+- Unresolved repeated patient IDs may affect the independence of observations.
+- The very severe category contains only eight records.
+- Records with ratios at or above 70% require further verification rather than automatic exclusion.
+
+### Conclusion
+
+The analysis demonstrates a descriptive inverse relationship between FEV1/FVC ratio and COPD severity. Further clinical and source validation is recommended before drawing definitive conclusions.
+
