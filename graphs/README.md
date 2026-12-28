@@ -1134,3 +1134,38 @@ The comparison supports the relative robustness of the associations between age,
 
 
 Most observations demonstrated limited individual influence on the regression model. Several potentially influential observations were identified, supporting further investigation and sensitivity analysis to evaluate model robustness.
+
+## 40. Standardized Regression Coefficients
+
+![Standardized Regression Coefficients](40_standardized_regression_coefficients.png)
+
+### Key Findings
+
+- SGRQ demonstrated the largest negative standardized association with exercise capacity.
+- Age demonstrated the second-largest negative standardized association.
+- FEV1 was the only predictor with a positive standardized association.
+- PackHistory demonstrated a smaller negative standardized association than age and SGRQ.
+- CAT and HAD demonstrated smaller negative associations that were not statistically significant.
+
+### Statistical Interpretation
+
+Standardized regression coefficients allow comparison of the relative magnitude and direction of adjusted associations across predictors measured in different units.
+
+### Clinical Interpretation
+
+Poorer respiratory health-related quality of life, older age, and greater cumulative smoking exposure were associated with reduced exercise capacity, while better pulmonary function was associated with greater exercise capacity.
+
+### Limitations
+
+- Standardized coefficients are dependent on the characteristics of the study sample.
+- The graph does not display confidence intervals or p-values.
+- Coefficient magnitude alone does not establish statistical significance or predictor importance.
+- Observational associations do not establish causality.
+
+### Conclusion
+
+Age, FEV1, and PackHistory demonstrated consistent statistically significant associations across all three regression models.
+
+Although SGRQ demonstrated the largest absolute standardized coefficient, its statistical significance was sensitive to the exclusion of potentially influential observations.
+
+
