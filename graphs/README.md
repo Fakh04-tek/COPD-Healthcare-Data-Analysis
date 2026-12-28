@@ -760,3 +760,35 @@ Walking distance demonstrated stronger correlations with symptom scores than the
 
 Functional exercise capacity demonstrated the strongest negative correlations with all three symptom scores among the clinical measurements examined. SGRQ showed the strongest observed relationship with walking distance. Further statistical analysis is required to evaluate independent associations and statistical significance.
 
+## 28. Spearman Correlation Bar Chart
+
+![Spearman Correlation Bar Chart](28_spearman_correlation_bar_chart.png)
+
+### Key Findings
+
+- All symptom scores demonstrated negative correlations with lung function and walking distance.
+- MWT1Best demonstrated the strongest negative correlations with all three symptom scores.
+- SGRQ showed the strongest overall negative correlation with walking distance (ρ = -0.510).
+- CAT demonstrated a moderate negative correlation with walking distance (ρ = -0.441).
+- HAD showed consistently weaker correlations than CAT and SGRQ.
+- FVC demonstrated the weakest correlations with all three symptom scores.
+
+### Clinical Interpretation
+
+Higher symptom burden, psychological distress, and poorer respiratory health-related quality of life were associated with reduced lung function and functional exercise capacity.
+
+The bar chart complements the correlation heatmap by facilitating comparison of the direction and magnitude of correlations across clinical measurements.
+
+### Limitations
+
+- Missing measurements.
+- Unresolved repeated patient IDs.
+- Potential measurement inconsistencies.
+- Potential confounding factors.
+- Statistical significance has not been established by this visualization.
+- Correlation does not establish causality.
+
+### Conclusion
+
+Walking distance demonstrated stronger negative correlations with symptom scores than the pulmonary function measurements examined. These findings highlight the potential importance of functional exercise capacity in assessing COPD-related health outcomes.
+
