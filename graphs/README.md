@@ -161,3 +161,37 @@ The dataset predominantly represents older adults. Age is an important factor wh
 ### Data Considerations
 
 These findings represent record-level frequencies rather than population-level COPD prevalence. The limited representation of younger individuals may affect the generalizability of the analytical findings.
+
+---
+
+## 8. Distribution of COPD Severity
+
+![COPD Severity Distribution](08_copd_severity_distribution.png)
+
+### Key Findings
+
+- The analysis included 101 COPD records.
+- Moderate COPD was the most frequently recorded
+  severity category, with 43 records (42.57%).
+- Severe COPD accounted for 27 records (26.73%).
+- Mild COPD accounted for 23 records (22.77%).
+- Very severe COPD accounted for 8 records (7.92%).
+- Moderate and severe COPD combined accounted
+  for 69.31% of all records.
+- Severe and very severe COPD combined accounted
+  for 34.65% of all records.
+
+### Clinical Interpretation
+
+Moderate COPD was the predominant severity category.
+The substantial representation of severe and very
+severe COPD highlights the importance of evaluating
+pulmonary function, symptom burden, and exercise
+capacity across severity categories.
+
+### Data Considerations
+
+These findings represent record-level severity
+distributions rather than unique-patient prevalence
+because repeated patient IDs were retained in
+the dataset.
