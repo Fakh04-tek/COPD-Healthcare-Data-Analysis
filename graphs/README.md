@@ -584,3 +584,37 @@ Better pulmonary function is associated with greater functional exercise capacit
 ### Conclusion
 
 FEV1 percent predicted demonstrates a moderate positive association with walking distance, accounting for approximately 17.9% of its observed variability. The association does not establish causality.
+
+## 23. Distribution of Walking Test Measurements
+
+![Distribution of Walking Test Measurements](23_walking_test_distributions.png)
+
+### Key Findings
+
+| Measurement | Mean (m) | Median (m) | SD (m) |
+|---|---:|---:|---:|
+| MWT1 | 385.86 | 419 | 104.74 |
+| MWT2 | 390.28 | 399 | 107.75 |
+| MWT1Best | 399.16 | 420 | 106.63 |
+
+- All three distributions showed a concentration of walking distances around 400–500 meters.
+- Walking distances demonstrated considerable variability.
+- Potential extreme observations were identified at both lower and higher walking distances.
+- MWT1Best demonstrated a higher mean walking distance than either individual walking test.
+
+### Clinical Interpretation
+
+The distributions demonstrate substantial differences in functional exercise capacity across COPD records.
+
+### Limitations
+
+- Two missing MWT1 measurements.
+- One missing MWT2 measurement.
+- One missing MWT1Best measurement.
+- Unresolved repeated patient IDs.
+- Potential outliers.
+
+### Conclusion
+
+The walking test distributions demonstrate considerable variability in functional exercise capacity. Further analysis is required to identify factors associated with these differences.
+
