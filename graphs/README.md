@@ -292,3 +292,35 @@ exposure rather than unique-patient prevalence.
 ### Conclusion
 
 Cumulative smoking exposure did not demonstrate a consistent increasing pattern across COPD severity categories in this dataset. Further investigation using validated patient-level data and adjustment for potential confounding factors is recommended.
+
+---
+
+## 12. Relationship Between FEV1PRED and COPD Severity
+
+![FEV1 Percent Predicted by COPD Severity](12_fev1pred_by_copd_severity.png)
+
+### Key Findings
+
+- FEV1 percent predicted decreased progressively across increasing COPD severity categories.
+- Mean FEV1PRED values were:
+  - Mild: 85.09%
+  - Moderate: 64.64%
+  - Severe: 39.97%
+  - Very severe: 24.00%
+- Potential lower outliers were observed in the mild and very severe categories.
+- Some records classified as mild COPD had unexpectedly low FEV1PRED values, suggesting potential classification inconsistencies.
+
+### Clinical Interpretation
+
+The decreasing pattern is consistent with worsening airflow obstruction. If FEV1PRED was used to define COPD severity, this relationship is expected and does not represent an independent association.
+
+### Limitations
+
+- Provisionally corrected FEV1PRED values require source verification.
+- Unresolved repeated patient IDs may affect the independence of observations.
+- The very severe COPD category contained only eight records.
+- Potential severity classification inconsistencies require further investigation.
+
+### Conclusion
+
+FEV1 percent predicted decreased progressively across COPD severity categories, consistent with worsening airflow obstruction. However, data quality concerns and potential classification inconsistencies limit interpretation.
