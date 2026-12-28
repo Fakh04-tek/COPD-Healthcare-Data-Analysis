@@ -792,3 +792,58 @@ The bar chart complements the correlation heatmap by facilitating comparison of 
 
 Walking distance demonstrated stronger negative correlations with symptom scores than the pulmonary function measurements examined. These findings highlight the potential importance of functional exercise capacity in assessing COPD-related health outcomes.
 
+## 29. Spearman Correlation of Clinical Variables
+
+![Clinical Correlation Heatmap](29_clinical_correlation_heatmap.png)
+
+### Key Findings
+
+| Variable Pair | Spearman Correlation |
+|---|---:|
+| FEV1 and FEV1PRED | 0.85 |
+| FEV1 and FVC | 0.82 |
+| CAT and SGRQ | 0.72 |
+| FEV1PRED and FEV1/FVC Ratio | 0.71 |
+| HAD and SGRQ | 0.56 |
+| CAT and HAD | 0.54 |
+| FEV1 and Walking Distance | 0.45 |
+| FVC and Walking Distance | 0.45 |
+| FEV1PRED and Walking Distance | 0.41 |
+| SGRQ and Walking Distance | -0.51 |
+| CAT and Walking Distance | -0.44 |
+| HAD and Walking Distance | -0.34 |
+| Age and Walking Distance | -0.27 |
+| Smoking History and Walking Distance | -0.24 |
+
+- Strong positive correlations were observed among pulmonary function measurements.
+- CAT, HAD, and SGRQ demonstrated positive correlations with one another.
+- Walking distance was positively correlated with pulmonary function measurements.
+- All three symptom scores were negatively correlated with walking distance.
+- SGRQ demonstrated the strongest negative correlation with walking distance.
+- Age and smoking history demonstrated weak negative correlations with walking distance.
+- Strong correlations among pulmonary function variables suggest potential multicollinearity.
+
+### Clinical Interpretation
+
+Better pulmonary function was associated with greater functional exercise capacity.
+
+Higher symptom burden, psychological distress, and poorer respiratory health-related quality of life were associated with reduced walking distance.
+
+The correlations among pulmonary function variables highlight the importance of assessing multicollinearity before developing multivariable regression models.
+
+### Limitations
+
+- Missing measurements.
+- Unresolved repeated patient IDs.
+- Potential measurement inconsistencies.
+- Potential confounding factors.
+- Statistical significance cannot be established from correlation coefficients alone.
+- Correlation does not establish causality.
+- Potential multicollinearity requires further assessment.
+
+### Conclusion
+
+The comprehensive Spearman correlation analysis identifies relationships among demographic characteristics, smoking history, pulmonary function, symptom burden, and functional exercise capacity.
+
+These findings provide a foundation for multivariable regression analysis and further investigation of factors associated with COPD-related health outcomes.
+
