@@ -5,6 +5,10 @@
 An independent healthcare data analytics portfolio project investigating clinical factors associated with exercise capacity in patients with Chronic Obstructive Pulmonary Disease (COPD).
 
 This project combines clinical knowledge, Python programming, statistical analysis, and Agile project management using Jira.
+## Project Notebook
+
+[View the Complete COPD Healthcare Data Analysis Notebook](COPD_Healthcare_Data_Analysis.ipynb)
+
 
 ## Project Objectives
 - Clean and validate clinical data.
