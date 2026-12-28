@@ -1103,6 +1103,34 @@ Observations exceeding the threshold warrant further investigation but do not ne
 - Cook's distance alone cannot establish whether an observation should be removed.
 - Potential within-patient dependence should be considered.
 
+## 39. Regression Coefficient Comparison Across Three Models
+
+![Regression Coefficient Comparison](39_regression_coefficient_comparison.png)
+
+### Key Findings
+
+- All six predictors maintained the same direction of association across the three regression models.
+- FEV1 demonstrated a consistent positive association with exercise capacity.
+- Age and smoking exposure demonstrated consistent negative associations with exercise capacity.
+- CAT and HAD remained statistically insignificant across all three models.
+- SGRQ demonstrated sensitivity to the exclusion of potentially influential observations.
+- Age, PackHistory, and FEV1 remained statistically significant across all three analytical approaches.
+
+### Clinical Interpretation
+
+Better pulmonary function was associated with greater walking distance, whereas older age and increased cumulative smoking exposure were associated with reduced exercise capacity.
+
+### Limitations
+
+- Regression coefficients are unstandardized.
+- Differences in measurement units prevent direct comparison of relative predictor importance.
+- The graph does not display confidence intervals or statistical significance.
+- Observational associations do not establish causality.
+
 ### Conclusion
+
+The comparison supports the relative robustness of the associations between age, smoking exposure, pulmonary function, and exercise capacity across the three regression models.
+### Conclusion
+
 
 Most observations demonstrated limited individual influence on the regression model. Several potentially influential observations were identified, supporting further investigation and sensitivity analysis to evaluate model robustness.
