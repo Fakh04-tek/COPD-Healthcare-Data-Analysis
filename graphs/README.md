@@ -847,3 +847,53 @@ The comprehensive Spearman correlation analysis identifies relationships among d
 
 These findings provide a foundation for multivariable regression analysis and further investigation of factors associated with COPD-related health outcomes.
 
+## 30. Spearman Correlation Heatmap Using Corrected FEV1PRED
+
+![Corrected Spearman Correlation Heatmap](30_corrected_spearman_correlation_heatmap.png)
+
+### Key Findings
+
+| Variable Pair | Spearman Correlation |
+|---|---:|
+| CAT and SGRQ | 0.718 |
+| HAD and SGRQ | 0.555 |
+| CAT and HAD | 0.545 |
+| FEV1 and Walking Distance | 0.455 |
+| SGRQ and Walking Distance | -0.510 |
+| Smoking History and Walking Distance | -0.238 |
+| Corrected FEV1PRED and Walking Distance | 0.02 |
+| FEV1 and Corrected FEV1PRED | 0.05 |
+| Corrected FEV1PRED and CAT | -0.06 |
+| Corrected FEV1PRED and HAD | -0.03 |
+| Corrected FEV1PRED and SGRQ | -0.10 |
+
+- CAT and SGRQ demonstrated the strongest positive correlation.
+- SGRQ demonstrated the strongest negative correlation with walking distance.
+- FEV1 demonstrated a moderate positive correlation with walking distance.
+- Smoking history demonstrated a weak negative correlation with walking distance.
+- Corrected FEV1PRED demonstrated weak or negligible correlations with the clinical variables examined.
+- The correlation between FEV1 and FEV1PRED decreased from 0.85 using the original variable to 0.05 using the corrected variable.
+- This substantial difference warrants further validation of the correction method.
+
+### Clinical Interpretation
+
+Greater symptom burden and poorer respiratory health-related quality of life were associated with reduced functional exercise capacity.
+
+The substantial differences between original and corrected FEV1PRED correlations highlight the importance of data validation and measurement consistency before clinical interpretation.
+
+### Limitations
+
+- Missing measurements.
+- Unresolved repeated patient IDs.
+- Potential measurement inconsistencies.
+- Potential confounding factors.
+- The FEV1PRED correction method requires further verification.
+- Correlation does not establish causality.
+- Statistical significance cannot be established from correlation coefficients alone.
+
+### Conclusion
+
+The corrected Spearman correlation analysis demonstrates relationships among pulmonary function, symptom burden, smoking history, and functional exercise capacity.
+
+Further validation of corrected FEV1PRED and assessment of statistical uncertainty using 95% cluster bootstrap confidence intervals are warranted.
+
