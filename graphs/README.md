@@ -106,3 +106,35 @@ The distribution highlights the presence of metabolic, cardiovascular, and muscu
 - Multiple comorbidities may coexist within the same record.
 - These findings represent record-level frequencies rather than unique-patient prevalence.
 - Interpretation assumes that 1 indicates the presence of a comorbidity, pending confirmation from the dataset documentation.
+
+---
+
+## 6. Age Distribution of COPD Records
+
+![Age Distribution](06_age_distribution.png)
+
+### Key Findings
+
+- The analysis included 101 observations.
+- The mean age was 70.1 years.
+- The median age was 71 years.
+- The standard deviation was 7.9 years.
+- Ages ranged from 44 to 88 years.
+- The middle 50% of observations ranged from
+  65 to 75 years.
+- The interquartile range was 10 years.
+- The distribution was unimodal and moderately
+  negatively skewed (skewness = -0.72).
+
+### Clinical Interpretation
+
+Older adults were predominantly represented
+in this COPD dataset. Age is an important
+variable when evaluating pulmonary function,
+exercise capacity, and functional limitations.
+
+### Data Considerations
+
+The age distribution describes the study
+sample and may not be representative of
+the general COPD population.
