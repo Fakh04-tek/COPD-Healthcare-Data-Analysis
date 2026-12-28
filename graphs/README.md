@@ -618,3 +618,38 @@ The distributions demonstrate substantial differences in functional exercise cap
 
 The walking test distributions demonstrate considerable variability in functional exercise capacity. Further analysis is required to identify factors associated with these differences.
 
+## 24. Distribution of Symptom Scores
+
+![Distribution of Symptom Scores](24_symptom_score_distributions.png)
+
+### Key Findings
+
+| Measurement | Records | Mean | Median | SD | Skewness |
+|---|---:|---:|---:|---:|---:|
+| CAT | 100 | 17.65 | 18.00 | 7.88 | -0.103 |
+| HAD | 100 | 10.73 | 9.50 | 7.34 | 0.677 |
+| SGRQ | 101 | 40.19 | 38.21 | 18.24 | 0.189 |
+
+- CAT scores ranged from 3 to 32.
+- HAD scores ranged from 0 to 30.
+- SGRQ scores ranged from 2 to 77.44.
+- CAT scores were approximately symmetric.
+- HAD scores demonstrated moderate positive skewness, with observations concentrated toward lower scores.
+- SGRQ scores were approximately symmetric with slight positive skewness.
+
+### Clinical Interpretation
+
+The distributions demonstrate variability in COPD symptom burden, psychological distress, and respiratory health-related quality of life.
+
+### Limitations
+
+- One CAT measurement was unavailable.
+- One HAD measurement was unavailable.
+- Unresolved repeated patient IDs.
+- Potential measurement inconsistencies.
+- Skewness alone does not establish normality.
+
+### Conclusion
+
+CAT, HAD, and SGRQ scores demonstrate heterogeneous health outcomes across COPD records. Further analysis is required to evaluate their relationships with disease severity and functional exercise capacity.
+
