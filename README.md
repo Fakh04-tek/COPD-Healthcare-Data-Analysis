@@ -43,6 +43,26 @@ This project combines clinical knowledge, Python programming, statistical analys
 - Robust standard errors
 - Influential observation assessment
 
+## Data Visualization Gallery
+
+The project includes 43 analytical visualizations with detailed statistical findings, clinical interpretations, limitations, and conclusions.
+
+The visualizations cover:
+
+- Clinical variable distributions
+- COPD severity and symptom assessment
+- Correlation analysis
+- Effect size analysis
+- Sensitivity analysis
+- Regression diagnostics
+- Standardized regression coefficients
+- Forest plots with 95% confidence intervals
+- Five-fold cross-validation
+- LOWESS linearity assessment
+
+[View All 43 Graphs and Detailed Findings](graphs/README.md)
+
+
 ## Key Findings
 - AGE: Each additional year of age was associated with a 3.94-meter decrease in walking distance.
 - PackHistory: Each additional pack-year was associated with a 0.87-meter decrease in walking distance.
@@ -51,6 +71,33 @@ This project combines clinical knowledge, Python programming, statistical analys
 - CAT and HAD did not demonstrate statistically significant adjusted associations with exercise capacity.
 
 These findings represent statistical associations, not causal relationships.
+
+## Model Validation and Robustness
+
+- Age, FEV1, and cumulative smoking exposure remained statistically significant across all three regression models.
+- SGRQ demonstrated the largest absolute standardized regression coefficient, but its statistical significance was sensitive to the exclusion of potentially influential observations.
+- Five-fold cross-validation demonstrated positive testing R² values across all five folds.
+- Training R² ranged from 0.483 to 0.572.
+- Testing R² ranged from 0.206 to 0.536.
+- LOWESS residual analysis suggested possible departures from linearity at higher predicted walking distances.
+
+## Study Limitations
+
+- The relatively small dataset may limit generalizability.
+- Observational associations do not establish causality.
+- Potential within-patient dependence should be considered.
+- Variability in cross-validation performance suggests limitations in predictive reliability.
+- Potential nonlinear relationships require further investigation.
+- External validation is necessary before clinical predictive application.
+
+## Clinical Conclusion
+
+Older age, greater cumulative smoking exposure, and poorer respiratory health-related quality of life were associated with reduced exercise capacity in the original regression model.
+
+Better pulmonary function was associated with greater walking distance.
+
+Age, FEV1, and smoking exposure demonstrated the most consistent statistical associations across the regression models.
+
 
 ## Agile Project Management
 The project was organized using Jira to practice Agile project management, including:
