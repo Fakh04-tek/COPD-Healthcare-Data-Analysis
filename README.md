@@ -9,6 +9,19 @@ This project combines clinical knowledge, Python programming, statistical analys
 
 [View the Complete COPD Healthcare Data Analysis Notebook](COPD_Healthcare_Data_Analysis.ipynb)
 
+## Dataset Description
+
+The original COPD dataset contains 101 observations and 24 columns, including demographic characteristics, smoking history, pulmonary function, disease severity, symptom scores, comorbidities, and walking distance.
+
+The dataset was used for educational and healthcare data analytics portfolio purposes.
+
+**Dataset Source:** [COPD Patients Dataset – Kaggle](https://www.kaggle.com/datasets/prakharrathi25/copd-student-dataset)
+
+**Dataset Version:** 2
+
+**License:** CC0: Public Domain (as listed on Kaggle).
+
+**Dataset Size:** 101 patients and 24 variables.
 
 ## Project Objectives
 - Clean and validate clinical data.
