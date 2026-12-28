@@ -1078,3 +1078,31 @@ The Q-Q plot provides preliminary visual support for approximate normality of th
 
 The regression residuals appear approximately normally distributed, with minor deviations in the upper tail. The Shapiro-Wilk test provides a supplementary assessment of residual normality.
 
+## 38. Cook's Distance – Influential Observations
+
+![Cook's Distance](38_cooks_distance.png)
+
+### Key Findings
+
+- The regression analysis included 98 observations.
+- The Cook's distance threshold (4/n) was 0.0408.
+- Most observations had Cook's distance values below the threshold.
+- Several observations exceeded the threshold, indicating potentially influential observations.
+- The maximum Cook's distance was approximately 0.06.
+- No observations had a Cook's distance exceeding 1.
+
+### Statistical Interpretation
+
+Cook's distance measures the potential influence of individual observations on the estimated regression coefficients.
+
+Observations exceeding the threshold warrant further investigation but do not necessarily indicate data errors or require removal.
+
+### Limitations
+
+- The 4/n threshold is a screening guideline rather than a definitive exclusion criterion.
+- Cook's distance alone cannot establish whether an observation should be removed.
+- Potential within-patient dependence should be considered.
+
+### Conclusion
+
+Most observations demonstrated limited individual influence on the regression model. Several potentially influential observations were identified, supporting further investigation and sensitivity analysis to evaluate model robustness.
