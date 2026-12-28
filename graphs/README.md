@@ -1241,5 +1241,42 @@ The regression model demonstrated positive predictive performance across all fiv
 
 Further validation using a larger, independent COPD dataset is recommended before clinical predictive application.
 
+## 43. Residuals vs. Fitted Values with LOWESS Smoothing
+
+![Visual Assessment of Linearity](43_residuals_lowess_linearity.png)
+
+### Key Findings
+
+- Residuals were distributed on both sides of the zero-reference line.
+- The LOWESS smoothing line demonstrated mild curvature.
+- A downward trend was observed at higher fitted walking distances.
+- The pattern suggests potential departures from linearity and systematic overprediction at higher fitted values.
+- No prominent funnel-shaped pattern was observed, consistent with the previously reported nonsignificant Breusch-Pagan test.
+
+### Statistical Interpretation
+
+LOWESS (Locally Weighted Scatterplot Smoothing) helps identify nonlinear patterns in regression residuals.
+
+A relatively horizontal smoothing line around zero supports the linearity assumption, whereas systematic curvature suggests potential model misspecification.
+
+### Clinical Interpretation
+
+The regression model may overestimate walking distance among COPD patients with higher predicted exercise capacity.
+
+### Limitations
+
+- Visual assessment of linearity is subjective.
+- LOWESS curvature does not definitively establish nonlinearity.
+- The relatively small sample size may affect the smoothing pattern.
+- A nonsignificant Breusch-Pagan test does not establish constant residual variance.
+- Potential within-patient dependence should be considered.
+
+### Conclusion
+
+The linearity assumption appears approximately satisfied across the central range of fitted values. However, potential nonlinear relationships at the extremes should be acknowledged as a model limitation.
+
+Further assessment of nonlinear relationships may improve model specification.
+
+
 
 
