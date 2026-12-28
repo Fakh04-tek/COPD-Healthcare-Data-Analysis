@@ -1168,4 +1168,41 @@ Age, FEV1, and PackHistory demonstrated consistent statistically significant ass
 
 Although SGRQ demonstrated the largest absolute standardized coefficient, its statistical significance was sensitive to the exclusion of potentially influential observations.
 
+## 41. Forest Plot of Regression Coefficients
+
+![Forest Plot](41_forest_plot_regression.png)
+
+### Key Findings
+
+- AGE demonstrated a statistically significant negative association with walking distance (95% CI: -5.91 to -1.97).
+- PackHistory demonstrated a statistically significant negative association (95% CI: -1.50 to -0.24).
+- FEV1 demonstrated a statistically significant positive association (95% CI: 17.90 to 62.42).
+- CAT and HAD confidence intervals crossed zero, indicating statistically nonsignificant associations.
+- SGRQ demonstrated a statistically significant negative association (95% CI: -3.55 to -0.56).
+
+### Statistical Interpretation
+
+The forest plot illustrates the direction, magnitude, and statistical uncertainty of adjusted regression coefficients.
+
+Confidence intervals that exclude zero indicate statistical significance at the 5% level.
+
+### Clinical Interpretation
+
+Older age, greater cumulative smoking exposure, and poorer respiratory health-related quality of life were associated with reduced exercise capacity.
+
+Better pulmonary function was associated with greater walking distance.
+
+### Limitations
+
+- Regression coefficients are unstandardized.
+- SGRQ lost statistical significance in the sensitivity analysis.
+- Statistical significance does not establish clinical importance.
+- Observational associations do not establish causality.
+
+### Conclusion
+
+AGE, PackHistory, and FEV1 demonstrated consistent statistically significant associations across all three regression models.
+
+SGRQ was statistically significant in the original model but demonstrated reduced robustness in the sensitivity analysis.
+
 
