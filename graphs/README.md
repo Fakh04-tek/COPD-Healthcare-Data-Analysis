@@ -138,3 +138,26 @@ exercise capacity, and functional limitations.
 The age distribution describes the study
 sample and may not be representative of
 the general COPD population.
+
+---
+
+## 7. COPD Records by Age Group
+
+![Age Group Distribution](07_age_group_distribution.png)
+
+### Key Findings
+
+- The analysis included 101 records.
+- The 70–79 age group had the highest frequency, with 49 records (48.51%).
+- The 60–69 age group accounted for 33 records (32.67%).
+- Individuals aged 60–79 accounted for 81.19% of all records.
+- Individuals aged 80 and older accounted for 9.90%.
+- The under-50 age group was the least represented (1.98%).
+
+### Clinical Interpretation
+
+The dataset predominantly represents older adults. Age is an important factor when evaluating pulmonary function, exercise capacity, comorbidities, and functional limitations.
+
+### Data Considerations
+
+These findings represent record-level frequencies rather than population-level COPD prevalence. The limited representation of younger individuals may affect the generalizability of the analytical findings.
