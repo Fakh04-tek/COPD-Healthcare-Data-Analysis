@@ -403,4 +403,32 @@ The distributions demonstrate considerable variability in pulmonary function acr
 
 The distributions demonstrate substantial variability in pulmonary function measurements. Further source validation is recommended before drawing definitive clinical conclusions.
 
+---
 
+## 18. Distribution of FEV1/FVC Ratio
+
+![FEV1/FVC Ratio Distribution](18_fev1_fvc_ratio_distribution.png)
+
+### Key Findings
+
+- A total of 101 records were analyzed.
+- The mean FEV1/FVC ratio was 53.87%.
+- The median ratio was 55.26%.
+- The standard deviation was 13.24 percentage points.
+- Ratios ranged from 24.76% to 84.86%.
+- 91 records (90.10%) fell below the 70% clinical threshold.
+- 10 records (9.90%) had ratios at or above 70%.
+
+### Clinical Interpretation
+
+The majority of records demonstrated reduced FEV1/FVC ratios, consistent with an obstructive spirometric pattern.
+
+### Limitations
+
+- Pre- or post-bronchodilator measurement status requires confirmation.
+- Records at or above 70% require further source verification.
+- Unresolved repeated patient IDs may affect the independence of observations.
+
+### Conclusion
+
+The distribution demonstrates a high prevalence of reduced FEV1/FVC ratios within the dataset. Further clinical and source validation is recommended before drawing definitive diagnostic conclusions.
