@@ -1020,4 +1020,37 @@ functional exercise capacity, symptom burden,
 and respiratory quality of life also showed
 meaningful group differences.
 
+## 36. Residuals vs. Fitted Values
+
+![Residuals vs. Fitted Values](36_residuals_vs_fitted.png)
+
+### Key Findings
+
+- Residuals were generally scattered around the
+  horizontal zero-reference line.
+- No obvious systematic curved pattern was observed,
+  providing preliminary support for linearity.
+- No distinct funnel-shaped pattern was identified,
+  although residual spread varied across fitted values.
+- Several large positive and negative residuals
+  suggested potential outliers.
+
+### Statistical Interpretation
+
+The residual plot provides preliminary support
+for linearity but does not establish
+homoscedasticity.
+
+### Limitations
+
+Visual inspection alone cannot confirm regression
+assumptions. Additional statistical assessment
+is necessary.
+
+### Conclusion
+
+Cluster-robust standard errors were used to
+account for potential within-patient dependence
+and heteroscedasticity.
+
 
