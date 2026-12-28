@@ -195,3 +195,38 @@ These findings represent record-level severity
 distributions rather than unique-patient prevalence
 because repeated patient IDs were retained in
 the dataset.
+
+---
+
+## 9. Relationship Between Age and COPD Severity
+
+![Age by COPD Severity](09_age_by_copd_severity.png)
+
+### Key Findings
+
+- The analysis included 101 COPD records.
+- Mild COPD had a median age of 70 years.
+- Moderate COPD had a median age of 72 years.
+- Severe COPD had a median age of 72 years.
+- Very severe COPD had a median age of 68 years.
+- Age distributions showed substantial overlap
+  across all severity categories.
+- The very severe category demonstrated greater
+  interquartile variability.
+- Potential outliers were observed in the mild
+  and severe categories.
+
+### Clinical Interpretation
+
+Increasing age did not show a consistent
+relationship with increasing COPD severity
+within this dataset. Statistical testing is
+required to determine whether age differences
+across severity categories are significant.
+
+### Data Considerations
+
+The small sample size of the very severe
+category (8 records) and unresolved repeated
+patient IDs limit the interpretation and
+generalizability of these findings.
