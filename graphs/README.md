@@ -358,6 +358,49 @@ These findings are consistent with worsening pulmonary function across increasin
 - Potential outliers require verification before exclusion.
 - Absolute lung volumes may be influenced by age, sex, and height.
 
-### Conclusion
+## Conclusion
 
 Both FEV1 and FVC decreased progressively across COPD severity categories, consistent with worsening pulmonary function. Data quality concerns and potential confounding factors should be considered when interpreting these findings.
+
+
+---
+
+## 15–17. Overall Distribution of Pulmonary Function Measurements
+
+### Distribution of FEV1
+
+![FEV1 Distribution](15_fev1_distribution.png)
+
+### Distribution of FVC
+
+![FVC Distribution](16_fvc_distribution.png)
+
+### Distribution of FEV1 Percent Predicted
+
+![FEV1 Percent Predicted Distribution](17_fev1pred_distribution.png)
+
+### Key Findings
+
+- FEV1 demonstrated a slightly right-skewed distribution, with the highest concentration of records between approximately 1.0 and 2.1 liters.
+- FEV1 ranged from 0.45 to 3.18 liters, with a mean and median of 1.60 liters.
+- FVC demonstrated a positively skewed distribution, with the highest concentration of records around 2.0–2.4 liters.
+- FVC ranged from 1.14 to 5.37 liters, with a mean of 2.95 liters and a median of 2.77 liters.
+- FEV1PRED demonstrated an approximately symmetric distribution centered around 60%, with values ranging from 14% to 102%.
+- All three measurements contained 101 non-missing records.
+
+### Clinical Interpretation
+
+The distributions demonstrate considerable variability in pulmonary function across the dataset. These measurements provide important clinical information for evaluating airflow obstruction and respiratory impairment.
+
+### Limitations
+
+- Previously identified pulmonary function inconsistencies require source verification.
+- Provisionally corrected FEV1PRED values may influence the distribution.
+- Unresolved repeated patient IDs may affect the independence of observations.
+- Distribution shapes were assessed visually.
+
+### Conclusion
+
+The distributions demonstrate substantial variability in pulmonary function measurements. Further source validation is recommended before drawing definitive clinical conclusions.
+
+
