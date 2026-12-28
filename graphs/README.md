@@ -38,3 +38,26 @@ determine the significance of these differences.
 ### Clinical Interpretation
 
 Lower FEV1 reflects greater airflow limitation. The observed pattern is consistent with spirometric COPD severity grading, which is based on FEV1 percent predicted.
+
+---
+
+## 3. Distribution of FEV1 Percent Predicted
+
+![FEV1 Predicted Distribution](03_fev1_predicted_distribution.png)
+
+### Key Findings
+
+- The analysis included 101 observations.
+- Mean FEV1 percent predicted was 58.53%.
+- Median FEV1 percent predicted was 60%.
+- Standard deviation was 22.29 percentage points.
+- The middle 50% of observations ranged from 42% to 75%.
+- The interquartile range was 33 percentage points.
+- Values ranged from 3.29% to 102%.
+- No outliers were identified using the 1.5 IQR criterion.
+
+### Clinical Interpretation
+
+The distribution demonstrates substantial variability in pulmonary function across the COPD study population. The median FEV1 percent predicted falls within the moderate spirometric airflow limitation range.
+
+The extremely low minimum value of 3.29% warrants verification against the original dataset.
