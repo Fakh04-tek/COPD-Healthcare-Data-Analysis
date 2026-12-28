@@ -1053,4 +1053,28 @@ Cluster-robust standard errors were used to
 account for potential within-patient dependence
 and heteroscedasticity.
 
+## 37. Q-Q Plot of Regression Residuals
+
+![Q-Q Plot of Regression Residuals](37_qq_plot_residuals.png)
+
+### Key Findings
+
+- Most residual quantiles closely followed the diagonal reference line.
+- The central portion of the distribution demonstrated good agreement with the theoretical normal distribution.
+- Minor deviations in the upper tail suggested possible mild positive skewness.
+- No substantial departures from normality were apparent in the visible portion of the plot.
+
+### Statistical Interpretation
+
+The Q-Q plot provides preliminary visual support for approximate normality of the regression residuals.
+
+### Limitations
+
+- Visual inspection alone cannot establish normality.
+- Tail deviations may indicate departures from the theoretical normal distribution.
+- Potential within-patient dependence should be considered when interpreting statistical normality tests.
+
+### Conclusion
+
+The regression residuals appear approximately normally distributed, with minor deviations in the upper tail. The Shapiro-Wilk test provides a supplementary assessment of residual normality.
 
