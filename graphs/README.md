@@ -324,3 +324,40 @@ The decreasing pattern is consistent with worsening airflow obstruction. If FEV1
 ### Conclusion
 
 FEV1 percent predicted decreased progressively across COPD severity categories, consistent with worsening airflow obstruction. However, data quality concerns and potential classification inconsistencies limit interpretation.
+
+---
+
+## 13–14. Relationship Between FEV1, FVC and COPD Severity
+
+### FEV1 by COPD Severity
+
+![FEV1 by COPD Severity](13_fev1_by_copd_severity.png)
+
+### FVC by COPD Severity
+
+![FVC by COPD Severity](14_fvc_by_copd_severity.png)
+
+### Key Findings
+
+- Both FEV1 and FVC demonstrated a progressive decreasing trend across increasing COPD severity categories.
+- Mean FEV1 decreased from 2.37 L in mild COPD to 0.64 L in very severe COPD.
+- Mean FVC decreased from 3.77 L in mild COPD to 1.82 L in very severe COPD.
+- The mild COPD category demonstrated the greatest interquartile variability in FEV1.
+- A potential upper outlier was observed in FEV1 within the severe category.
+- A potential lower outlier was observed in FVC within the very severe category.
+
+### Clinical Interpretation
+
+These findings are consistent with worsening pulmonary function across increasing COPD severity categories. However, if spirometry measurements were used to define severity, the observed relationships are not entirely independent.
+
+### Limitations
+
+- Previously identified pulmonary function inconsistencies require source verification.
+- Unresolved repeated patient IDs may affect the independence of observations.
+- The very severe COPD category contained only eight records.
+- Potential outliers require verification before exclusion.
+- Absolute lung volumes may be influenced by age, sex, and height.
+
+### Conclusion
+
+Both FEV1 and FVC decreased progressively across COPD severity categories, consistent with worsening pulmonary function. Data quality concerns and potential confounding factors should be considered when interpreting these findings.
