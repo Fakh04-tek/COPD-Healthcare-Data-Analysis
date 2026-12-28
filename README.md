@@ -23,6 +23,10 @@ The dataset was used for educational and healthcare data analytics portfolio pur
 
 **Dataset Size:** 101 patients and 24 variables.
 
+### Data Privacy
+
+The publicly available Kaggle dataset contains numerical patient identifiers, demographic characteristics, clinical measurements, and comorbidity indicators. No direct personal identifiers, such as patient names, addresses, or dates of birth, were identified during the column review. The data is used for educational and healthcare analytics portfolio purposes.
+
 ## Project Objectives
 - Clean and validate clinical data.
 - Explore relationships between clinical variables.
