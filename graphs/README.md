@@ -61,3 +61,26 @@ Lower FEV1 reflects greater airflow limitation. The observed pattern is consiste
 The distribution demonstrates substantial variability in pulmonary function across the COPD study population. The median FEV1 percent predicted falls within the moderate spirometric airflow limitation range.
 
 The extremely low minimum value of 3.29% warrants verification against the original dataset.
+
+---
+
+## 4. FEV1 Percent Predicted After Provisional Correction
+
+![Corrected FEV1 Distribution](04_fev1pred_corrected_distribution.png)
+
+### Key Findings
+
+- The analysis included 101 observations.
+- Mean FEV1 percent predicted increased from 58.53% to 59.48%.
+- The median remained approximately 60%.
+- The middle 50% of observations ranged from approximately 43% to 75%.
+- No statistical outliers were identified using the 1.5 IQR criterion.
+- The distribution appears relatively balanced.
+
+### Clinical Interpretation
+
+Pulmonary function demonstrates substantial variability across the COPD study population. The median remains within the moderate spirometric airflow limitation range.
+
+### Data Quality Considerations
+
+Two values were provisionally corrected. These corrections still require verification against the original source records.
