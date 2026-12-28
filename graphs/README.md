@@ -961,3 +961,63 @@ The observed relationships among symptom burden, pulmonary function, respiratory
 
 Neither outlier exclusion nor patient-level aggregation substantially altered the observed correlation patterns. These findings support the relative robustness of the selected clinical associations under the sensitivity analyses performed. Further validation is recommended.
 
+## 33. Effect Size Analysis – Welch-Based Cohen's f
+
+![Welch-Based Cohen's f](33_effect_size_cohens_f.png)
+
+### Key Findings
+
+- FEV1 demonstrated a large effect size
+  (Cohen's f = 1.5755) across COPD severity groups.
+- This indicates substantial differences in
+  pulmonary function across severity categories.
+
+## 34. Effect Size Analysis – Rank-Based Eta Squared
+
+![Rank-Based Eta Squared](34_effect_size_rank_eta_squared.png)
+
+### Key Findings
+
+- FEV1 percent predicted: 0.8162 (large).
+- FVC: 0.3178 (large).
+- Walking distance (MWT1Best): 0.1599 (large).
+- HAD score: 0.0343 (small).
+- Smoking history: 0.0000 (negligible estimated effect).
+
+## 35. Effect Size Analysis – Eta Squared
+
+![Eta Squared](35_effect_size_eta_squared.png)
+
+### Key Findings
+
+- FVC percent predicted: 0.4247 (large).
+- FEV1/FVC ratio: 0.4197 (large).
+- CAT score: 0.1555 (large).
+- SGRQ score: 0.1149 (medium).
+
+### Clinical Interpretation
+
+Pulmonary function, exercise capacity, and symptom
+burden demonstrated substantial differences across
+COPD severity groups.
+
+### Limitations
+
+- Large pulmonary function effect sizes may be
+  partly expected because of severity classification.
+- Different effect size measures should not be
+  directly compared.
+- Effect size classifications are conventional
+  guidelines, not definitive clinical thresholds.
+- Effect sizes do not establish causality or
+  statistical significance.
+
+### Conclusion
+
+Pulmonary function variables demonstrated large
+effect sizes across COPD severity groups, while
+functional exercise capacity, symptom burden,
+and respiratory quality of life also showed
+meaningful group differences.
+
+
